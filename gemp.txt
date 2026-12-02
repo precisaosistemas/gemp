@@ -2,12 +2,12 @@
 
 [Update]
 Name = GEMP
-ProductVersion = 1.141.4
-URL = https://github.com/precisaosistemas/gemp/releases/download/v1.141.4/gemp-1.141.4.exe
-Size = 226626976
-MD5 = c48b587e3ba333151e32a3c97ef50fb5
+ProductVersion = 1.141.5
+URL = https://github.com/precisaosistemas/gemp/releases/download/v1.141.5/gemp-1.141.5.exe
+Size = 226614728
+MD5 = 932bc69bcec1b16e98c43505d944aba6
 CommandLine = /exenoui /qn
-ServerFileName = gemp-1.141.4.exe
+ServerFileName = gemp-1.141.5.exe
 Flags = SilentInstall|NoRedetect
 RegistryKey = HKUD\Software\Precisao Sistemas\GEMP\Version
-Version = 1.141.4
+Version = 1.141.5
